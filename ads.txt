@@ -1,0 +1,13 @@
+EHOME-PANEL-ADS 2
+serial=1798266872
+stat=https://ehome-stat.msw741121.workers.dev/collect
+cat=food|美食
+cat=life|生活服務
+cat=shop|購物
+cat=home|居家修繕
+item=amy41mmzw|food|1|1|202612260000|202701252359|測試廣告 請忽略||ad-f10fcff06fa4.jpg|ad-2cb80114a425.jpg
+hero=amy41mmzw|0|202612260000|202701252359|ad-09a6efb0bcea.jpg
+file=ad-09a6efb0bcea.jpg|8350|09a6efb0bcea216a05e914b8a8f7f04425256b134fa3795109b07962dc21faf0
+file=ad-2cb80114a425.jpg|16552|2cb80114a425c4a5b37e572aa20e927102f8082b73ff7d1021262376e95cd957
+file=ad-f10fcff06fa4.jpg|2635|f10fcff06fa4ea8fb608ea4038f057d8199e978004cdafee8fd1ee3b76bbeab8
+sig=90dce47fc60cb94467e7740ff32d151ec9dcb43d15f08fa6ea91f2ac4129ddb4a15820540fef2a22f0730b29e1130394111e130e0836144957714da33e7c5447
