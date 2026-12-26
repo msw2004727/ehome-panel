@@ -1,8 +1,8 @@
 EHOME-PANEL-UPDATE 1
-version=1.4.1
-build=141
-file=EHOMEPanel-141.exe
-size=631296
-sha256=e442c29137cde293424d016dc8a07e55a5e8d9b891420a48926a449c6223c69d
-note=新增 8 種全螢幕時鐘、主題顏色、功能開關和優惠專區。
-sig=588b3f2bc6db5fc0abe5173a389ff6dccb6007b12e8526fb72592a64ed6864e1417e6f114cf6fd946812fe857af9381bcff653fb3bd36c90c2331c922e8f9d90
+version=1.4.2
+build=142
+file=EHOMEPanel-142.exe
+size=633856
+sha256=3d68d7996e599a63fb7ef36fae67e896922e7a4c821e46220c921209b0f3c684
+note=返回原廠改成小圓圈，不易誤觸；優惠改由雲端後台發布。
+sig=f7c53a4b84e202c51211b8d2cb0c75777a4f9981389e29fd36b15d391e479d4fc23808625af30c4ccb886a87ba119e1d4a2c1e9bc95d0ee2df57997866053ecf
