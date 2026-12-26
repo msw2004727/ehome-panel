@@ -1,8 +1,8 @@
 EHOME-PANEL-UPDATE 1
-version=1.4.3
-build=143
-file=EHOMEPanel-143.exe
-size=686080
-sha256=5cd6d311cba058020441bf74fb6fa22df2aec8cc08394313ae88d589cdf3447a
-note=時鐘改成滿版；可以換字體；家裡設備能新增和刪除；設定頁多了恢復按鈕。
-sig=542de8182bdf572471a8464089f5cd439a4e61fa73e1a3f362e2e6b4812cd2b181b625109014bcb1549380eda33e7e447316f1559d0572dbaede9341fc817cb4
+version=1.4.4
+build=144
+file=EHOMEPanel-144.exe
+size=690688
+sha256=8de9be14d78af17915b79db7d6b840449eb3f38c190bc9172d3328fc4c6c7a4c
+note=時鐘顏色跟著主題走；新增純黑、純白、黑金、白灰、活潑五種主題。
+sig=d43b23393aaa733b9863bbabe593af9e7f442f9acecb839b1bc26045969ab4b9c432bdb3ca761a700b4988650c42c090fc12f4975a5f0da6e6811b6cd059d05b
