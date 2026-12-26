@@ -1,8 +1,8 @@
 EHOME-PANEL-UPDATE 1
-version=1.4.2
-build=142
-file=EHOMEPanel-142.exe
-size=633856
-sha256=3d68d7996e599a63fb7ef36fae67e896922e7a4c821e46220c921209b0f3c684
-note=返回原廠改成小圓圈，不易誤觸；優惠改由雲端後台發布。
-sig=f7c53a4b84e202c51211b8d2cb0c75777a4f9981389e29fd36b15d391e479d4fc23808625af30c4ccb886a87ba119e1d4a2c1e9bc95d0ee2df57997866053ecf
+version=1.4.3
+build=143
+file=EHOMEPanel-143.exe
+size=686080
+sha256=5cd6d311cba058020441bf74fb6fa22df2aec8cc08394313ae88d589cdf3447a
+note=時鐘改成滿版；可以換字體；家裡設備能新增和刪除；設定頁多了恢復按鈕。
+sig=542de8182bdf572471a8464089f5cd439a4e61fa73e1a3f362e2e6b4812cd2b181b625109014bcb1549380eda33e7e447316f1559d0572dbaede9341fc817cb4
