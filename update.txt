@@ -1,8 +1,8 @@
 EHOME-PANEL-UPDATE 1
-version=1.4.4
-build=144
-file=EHOMEPanel-144.exe
-size=690688
-sha256=8de9be14d78af17915b79db7d6b840449eb3f38c190bc9172d3328fc4c6c7a4c
-note=時鐘顏色跟著主題走；新增純黑、純白、黑金、白灰、活潑五種主題。
-sig=d43b23393aaa733b9863bbabe593af9e7f442f9acecb839b1bc26045969ab4b9c432bdb3ca761a700b4988650c42c090fc12f4975a5f0da6e6811b6cd059d05b
+version=1.4.6
+build=146
+file=EHOMEPanel-146.exe
+size=692224
+sha256=ae0a52e849788c454b1c2c28bd0a07d6e6f016815c8f0f5d0b2f8df8d27547ff
+note=時鐘的小時固定兩位數，例如 05:00；修好「黑金」「白灰」「活潑」主題點了沒反應。
+sig=77af854d4728e3142358f31a0fdeff404537490f8a434d547bb260585bf96dd021cb91cacea0c7f7289a2add6b986678b014a9e520def12850ee4c6fd265d44f
